@@ -1,0 +1,1 @@
+![2FA](https://github.com/digital-technology-agency/password-generator/blob/master/pic/2fa.png)
