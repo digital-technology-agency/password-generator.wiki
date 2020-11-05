@@ -1,0 +1,1 @@
+![Settings view](https://github.com/digital-technology-agency/password-generator/blob/master/pic/setting-view.png)
