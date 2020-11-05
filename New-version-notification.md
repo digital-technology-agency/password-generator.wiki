@@ -1,0 +1,1 @@
+![New version notification](https://github.com/digital-technology-agency/password-generator/blob/master/pic/new_version_status.png)
