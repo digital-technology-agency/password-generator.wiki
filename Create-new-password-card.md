@@ -1,0 +1,1 @@
+![Password card](https://github.com/digital-technology-agency/password-generator/blob/master/pic/create-card-information.png)
