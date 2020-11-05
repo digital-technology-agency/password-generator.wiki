@@ -1,0 +1,1 @@
+![Create certificate](https://github.com/digital-technology-agency/password-generator/blob/master/pic/create-certificate.png)
